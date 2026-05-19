@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Kittur Rani Chennamma",
+    "district": "Belagavi",
+    "story_en": [
+      "Page 1: Rani Chennamma was the Queen of Kittur. She was trained in horse riding, sword fighting, and archery from a young age. She became a brave ruler who cared deeply for her people.",
+      "Page 2: In 1824, she led a rebellion against the British East India Company. When they tried to take over her kingdom, she famously asked 'Why should I pay you tax?'. She is a symbol of bravery in Karnataka."
+    ],
+    "story_kn": [
+      "ಪುಟ 1: ರಾಣಿ ಚೆನ್ನಮ್ಮ ಕಿತ್ತೂರಿನ ವೀರ ರಾಣಿ. ಅವರು ಚಿಕ್ಕ ವಯಸ್ಸಿನಲ್ಲೇ ಕುದುರೆ ಸವಾರಿ, ಖಡ್ಗ ವರಸೆ ಮತ್ತು ಬಿಲ್ಲುಗಾರಿಕೆಯಲ್ಲಿ ತರಬೇತಿ ಪಡೆದಿದ್ದರು. ಅವರು ತಮ್ಮ ಪ್ರಜೆಗಳನ್ನು ಬಹಳ ಪ್ರೀತಿಸುತ್ತಿದ್ದರು.",
+      "ಪುಟ 2: 1824 ರಲ್ಲಿ ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ವಿರುದ್ಧ ಅವರು ದಂಗೆ ಎದ್ದರು. ಬ್ರಿಟಿಷರು ಕಿತ್ತೂರನ್ನು ವಶಪಡಿಸಿಕೊಳ್ಳಲು ಪ್ರಯತ್ನಿಸಿದಾಗ 'ನಿಮಗೆ ನಾನು ಏಕೆ ತೆರಿಗೆ ಕೊಡಬೇಕು?' ಎಂದು ಸವಾಲು ಹಾಕಿದರು."
+    ],
+    "quizzes": [
+      {
+        "question_en": "In which year did Rani Chennamma fight the British?",
+        "question_kn": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಯಾವ ವರ್ಷದಲ್ಲಿ ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ಹೋರಾಡಿದರು?",
+        "options_en": ["1824", "1857", "1947"],
+        "options_kn": ["1824", "1857", "1947"],
+        "correctIndex": 0
+      },
+      {
+        "question_en": "Which kingdom did Rani Chennamma rule?",
+        "question_kn": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಯಾವ ಸಂಸ್ಥಾನವನ್ನು ಆಳಿದರು?",
+        "options_en": ["Mysuru", "Kittur", "Keladi"],
+        "options_kn": ["ಮೈಸೂರು", "ಕಿತ್ತೂರು", "ಕೆಳದಿ"],
+        "correctIndex": 1
+      },
+      {
+        "question_en": "Against whom did she lead the rebellion?",
+        "question_kn": "ಅವರು ಯಾರ ವಿರುದ್ಧ ದಂಗೆಯನ್ನು ಮುನ್ನಡೆಸಿದರು?",
+        "options_en": ["British East India Company", "French Army", "Portuguese"],
+        "options_kn": ["ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿ", "ಫ್ರೆಂಚ್ ಸೈನ್ಯ", "ಪೋರ್ಚುಗೀಸ್"],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "name": "Tipu Sultan",
+    "district": "Mysuru",
+    "story_en": [
+      "Page 1: Tipu Sultan, known as the 'Tiger of Mysore', was a powerful ruler and a pioneer of rocket artillery. He was a highly educated leader who used advanced technology in his battles.",
+      "Page 2: He fought four wars against the British to keep Mysore independent. He died in 1799 while defending his capital city, Srirangapatna, choosing a hero's death over surrender."
+    ],
+    "story_kn": [
+      "ಪುಟ 1: ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಅವರನ್ನು 'ಮೈಸೂರು ಹುಲಿ' ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು. ಇವರು ಯುದ್ಧದಲ್ಲಿ ಕ್ಷಿಪಣಿ ತಂತ್ರಜ್ಞಾನವನ್ನು ಬಳಸಿದ ವಿಶ್ವದ ಮೊದಲ ಆಡಳಿತಗಾರರಲ್ಲಿ ಒಬ್ಬರು.",
+      "ಪುಟ 2: ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ನಾಲ್ಕು ಯುದ್ಧಗಳನ್ನು ಮಾಡಿದ ಇವರು ಮೈಸೂರನ್ನು ಸ್ವತಂತ್ರವಾಗಿಡಲು ಶ್ರಮಿಸಿದರು. 1799 ರಲ್ಲಿ ತಮ್ಮ ರಾಜಧಾನಿ ಶ್ರೀರಂಗಪಟ್ಟಣವನ್ನು ರಕ್ಷಿಸುವಾಗ ವೀರಮರಣವನ್ನಪ್ಪಿದರು."
+    ],
+    "quizzes": [
+      {
+        "question_en": "Who is known as the Tiger of Mysore?",
+        "question_kn": "ಯಾರನ್ನು 'ಮೈಸೂರು ಹುಲಿ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ?",
+        "options_en": ["Kempegowda", "Tipu Sultan", "Basavanna"],
+        "options_kn": ["ಕೆಂಪೇಗೌಡ", "ಟಿಪ್ಪು ಸುಲ್ತಾನ್", "ಬಸವಣ್ಣ"],
+        "correctIndex": 1
+      },
+      {
+        "question_en": "Where was Tipu Sultan's capital city?",
+        "question_kn": "ಟಿಪ್ಪು ಸುಲ್ತಾನರ ರಾಜಧಾನಿ ನಗರ ಯಾವುದು?",
+        "options_en": ["Bengaluru", "Srirangapatna", "Mysuru"],
+        "options_kn": ["ಬೆಂಗಳೂರು", "ಶ್ರೀರಂಗಪಟ್ಟಣ", "ಮೈಸೂರು"],
+        "correctIndex": 1
+      },
+      {
+        "question_en": "In which technology was Tipu Sultan a pioneer?",
+        "question_kn": "ಯಾವ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಪ್ರವರ್ತಕರಾಗಿದ್ದರು?",
+        "options_en": ["Rocket Artillery", "Steam Engine", "Printing Press"],
+        "options_kn": ["ಕ್ಷಿಪಣಿ ಕಲೆ", "ಹಬೆ ಇಂಜಿನ್", "ಮುದ್ರಣ ಯಂತ್ರ"],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "name": "Kempegowda",
+    "district": "Bangalore",
+    "story_en": [
+      "Page 1: Nadaprabhu Kempegowda founded the city of Bengaluru in 1537. He was a visionary leader under the Vijayanagara Empire who planned the city with markets and tanks.",
+      "Page 2: He built four famous watchtowers to mark the boundaries of the growing city. He is remembered for his contribution to the culture and architecture of Karnataka."
+    ],
+    "story_kn": [
+      "ಪುಟ 1: ನಾದಪ್ರಭು ಕೆಂಪೇಗೌಡರು 1537 ರಲ್ಲಿ ಬೆಂಗಳೂರು ನಗರವನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಇವರು ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಅಡಿಯಲ್ಲಿ ಮಾರುಕಟ್ಟೆಗಳು ಮತ್ತು ಕೆರೆಗಳೊಂದಿಗೆ ನಗರವನ್ನು ಯೋಜಿಸಿದ ದೂರದೃಷ್ಟಿಯ ನಾಯಕರಾಗಿದ್ದರು.",
+      "ಪುಟ 2: ಬೆಳೆಯುತ್ತಿರುವ ನಗರದ ಗಡಿಗಳನ್ನು ಗುರುತಿಸಲು ಅವರು ನಾಲ್ಕು ಪ್ರಸಿದ್ಧ ಗೋಪುರಗಳನ್ನು ನಿರ್ಮಿಸಿದರು. ಕರ್ನಾಟಕದ ಸಂಸ್ಕೃತಿ ಮತ್ತು ವಾಸ್ತುಶಿಲ್ಪಕ್ಕೆ ಅವರ ಕೊಡುಗೆ ಅಪಾರ."
+    ],
+    "quizzes": [
+      {
+        "question_en": "Who is known as the founder of Bengaluru?",
+        "question_kn": "ಬೆಂಗಳೂರಿನ ಸ್ಥಾಪಕರು ಯಾರು?",
+        "options_en": ["Ashoka", "Basavanna", "Kempegowda"],
+        "options_kn": ["ಅಶೋಕ", "ಬಸವಣ್ಣ", "ಕೆಂಪೇಗೌಡ"],
+        "correctIndex": 2
+      },
+      {
+        "question_en": "Under which empire was Kempegowda a chieftain?",
+        "question_kn": "ಕೆಂಪೇಗೌಡರು ಯಾವ ಸಾಮ್ರಾಜ್ಯದ ಅಡಿಯಲ್ಲಿ ಪಾಳೆಯಗಾರರಾಗಿದ್ದರು?",
+        "options_en": ["Chola", "Maratha", "Vijayanagara"],
+        "options_kn": ["ಚೋಳ", "ಮರಾಠ", "ವಿಜಯನಗರ"],
+        "correctIndex": 2
+      },
+      {
+        "question_en": "How many watchtowers did he build for the city boundaries?",
+        "question_kn": "ನಗರದ ಗಡಿಗಳಿಗಾಗಿ ಅವರು ಎಷ್ಟು ಗೋಪುರಗಳನ್ನು ನಿರ್ಮಿಸಿದರು?",
+        "options_en": ["Two", "Four", "Eight"],
+        "options_kn": ["ಎರಡು", "ನಾಲ್ಕು", "ಎಂಟು"],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "name": "Onake Obavva",
+    "district": "Chitradurga",
+    "story_en": [
+      "Page 1: Onake Obavva was a legendary woman from Chitradurga. She noticed enemy soldiers sneaking into the fort through a narrow hole while her husband was at lunch.",
+      "Page 2: Armed with only a wooden pestle (Onake), she killed every soldier who entered the hole one by one. Her bravery saved the Chitradurga Fort from being captured."
+    ],
+    "story_kn": [
+      "ಪುಟ 1: ಓಬವ್ವ ಚಿತ್ರದುರ್ಗದ ವೀರ ಮಹಿಳೆ. ತನ್ನ ಪತಿ ಊಟ ಮಾಡುತ್ತಿದ್ದಾಗ, ಶತ್ರು ಸೈನಿಕರು ರಹಸ್ಯ ಕಿಂಡಿಯ ಮೂಲಕ ಕೋಟೆಯನ್ನು ಪ್ರವೇಶಿಸುವುದನ್ನು ಇವರು ಗಮನಿಸಿದರು.",
+      "ಪುಟ 2: ಕೇವಲ ಒಂದು ಒನಕೆಯನ್ನು ಹಿಡಿದು ಕೋಟೆಯನ್ನು ಪ್ರವೇಶಿಸುತ್ತಿದ್ದ ಪ್ರತಿಯೊಬ್ಬ ಸೈನಿಕನನ್ನು ಸಂಹರಿಸಿದರು. ಇವರ ಶೌರ್ಯ ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಶತ್ರುಗಳಿಂದ ರಕ್ಷಿಸಿತು."
+    ],
+    "quizzes": [
+      {
+        "question_en": "What weapon did Obavva use to fight the soldiers?",
+        "question_kn": "ಓಬವ್ವ ಸೈನಿಕರ ವಿರುದ್ಧ ಹೋರಾಡಲು ಯಾವ ಆಯುಧವನ್ನು ಬಳಸಿದರು?",
+        "options_en": ["Sword", "Pestle (Onake)", "Bow"],
+        "options_kn": ["ಖಡ್ಗ", "ಒನಕೆ", "ಬಿಲ್ಲು"],
+        "correctIndex": 1
+      },
+      {
+        "question_en": "Which fort did she save from the enemy?",
+        "question_kn": "ಅವರು ಶತ್ರುಗಳಿಂದ ಯಾವ ಕೋಟೆಯನ್ನು ರಕ್ಷಿಸಿದರು?",
+        "options_en": ["Mysore", "Bidar", "Chitradurga"],
+        "options_kn": ["ಮೈಸೂರು", "ಬೀದರ್", "ಚಿತ್ರದುರ್ಗ"],
+        "correctIndex": 2
+      },
+      {
+        "question_en": "What was her husband's role at the fort?",
+        "question_kn": "ಕೋಟೆಯಲ್ಲಿ ಆಕೆಯ ಪತಿಯ ಪಾತ್ರವೇನಾಗಿತ್ತು?",
+        "options_en": ["King", "Guard", "Cook"],
+        "options_kn": ["ಅರಸ", "ಕಾವಲುಗಾರ", "ಅಡುಗೆಯವ"],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "name": "Basavanna",
+    "district": "Bijapur",
+    "story_en": [
+      "Page 1: Basavanna was a 12th-century philosopher and social reformer. He rejected social discrimination and taught that 'Work is Worship' (Kayakave Kailasa).",
+      "Page 2: He established the 'Anubhava Mantapa', which was a parliament where people of all backgrounds discussed spirituality. He shared his wisdom through poems called Vachanas."
+    ],
+    "story_kn": [
+      "ಪುಟ 1: ಬಸವಣ್ಣನವರು 12 ನೇ ಶತಮಾನದ ಮಹಾನ್ ಸಮಾಜ ಸುಧಾರಕರು. ಇವರು ಜಾತಿ ಪದ್ಧತಿಯನ್ನು ವಿರೋಧಿಸಿ 'ಕಾಯಕವೇ ಕೈಲಾಸ' ಎಂಬ ತತ್ವವನ್ನು ಸಾರಿದರು.",
+      "ಪುಟ 2: ಇವರು 'ಅನುಭವ ಮಂಟಪ'ವನ್ನು ಸ್ಥಾಪಿಸಿದರು, ಇದು ಆಧ್ಯಾತ್ಮಿಕ ಸಂಸತ್ತಿನಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿತ್ತು. ಇವರ ವಚನಗಳು ಇಂದಿಗೂ ನಮಗೆ ಮಾರ್ಗದರ್ಶಿಯಾಗಿವೆ."
+    ],
+    "quizzes": [
+      {
+        "question_en": "What is the meaning of 'Kayakave Kailasa'?",
+        "question_kn": "'ಕಾಯಕವೇ ಕೈಲಾಸ' ಎಂದರೆ ಏನು?",
+        "options_en": ["Truth is God", "Work is Worship", "Peace is Life"],
+        "options_kn": ["ಸತ್ಯವೇ ದೇವರು", "ಕಾಯಕವೇ ಕೈಲಾಸ", "ಶಾಂತಿಯೇ ಜೀವನ"],
+        "correctIndex": 1
+      },
+      {
+        "question_en": "What spiritual parliament did Basavanna establish?",
+        "question_kn": "ಬಸವಣ್ಣನವರು ಯಾವ ಆಧ್ಯಾತ್ಮಿಕ ಸಂಸತ್ತನ್ನು ಸ್ಥಾಪಿಸಿದರು?",
+        "options_en": ["Vidhana Sabha", "Anubhava Mantapa", "Lok Sabha"],
+        "options_kn": ["ವಿಧಾನಸಭೆ", "ಅನುಭವ ಮಂಟಪ", "ಲೋಕಸಭೆ"],
+        "correctIndex": 1
+      },
+      {
+        "question_en": "What are Basavanna's short spiritual poems called?",
+        "question_kn": "ಬಸವಣ್ಣನವರ ಆಧ್ಯಾತ್ಮಿಕ ಕವನಗಳನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+        "options_en": ["Vachanas", "Shlokas", "Dohas"],
+        "options_kn": ["ವಚನಗಳು", "ಶ್ಲೋಕಗಳು", "ದೋಹಗಳು"],
+        "correctIndex": 0
+      }
+    ]
+  }
+]
